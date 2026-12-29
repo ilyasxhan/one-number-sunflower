@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.venv/
+frames/
+sunflower.png
+sound.wav
+film.mp4
